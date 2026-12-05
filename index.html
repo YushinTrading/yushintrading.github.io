@@ -155,9 +155,10 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
 .statement{max-width:25em;font-size:clamp(1.5rem,1.1rem + 1.7vw,2.25rem);line-height:1.16;letter-spacing:-.026em}
 .about-body{margin-top:clamp(28px,3.8vw,48px)}
 .prose{display:grid;gap:14px;max-width:32em;font-size:clamp(1.0625rem,1rem + .3vw,1.1875rem);line-height:1.58}
-.sign{display:flex;align-items:center;gap:14px;margin-top:26px}
-.portrait{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
-.sign-name{display:block;font:700 1.125rem/1.2 var(--display);color:var(--ink)}
+.sign{display:flex;align-items:center;gap:20px;margin-top:32px}
+.portrait{flex:none;width:112px;height:112px;border-radius:50%;object-fit:cover;background:#D9E3EC}
+@media (max-width:479px){.sign{gap:16px}.portrait{width:88px;height:88px}}
+.sign-name{display:block;font:700 1.1875rem/1.2 var(--display);color:var(--ink)}
 .sign-role{display:block;margin-top:3px;font-size:.9375rem;color:var(--muted)}
 .tile{padding:clamp(22px,3vw,36px);border-radius:24px;background:var(--paper)}
 .tile h3{font-weight:600;font-size:1rem;line-height:1.2}
@@ -282,9 +283,8 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
         <p>The work was hands-on. I found factories in China, cleared imports through customs, set up and managed local branches, built sales teams and found B2B customers.</p>
         <p>I work the same way today, and I tell you plainly where your order stands.</p>
       </div>
-      <!-- Portrait: when a photo is ready, add inside .sign, before the text:
-           <img class="portrait" src="yushin-lee.jpg" alt="Yushin Lee" width="144" height="144"> -->
       <p class="sign">
+        <img class="portrait" src="yushin-lee.jpg" alt="Portrait of Yushin Lee" width="400" height="400" loading="lazy" decoding="async">
         <span>
           <span class="sign-name">Yushin Lee</span>
           <span class="sign-role">Founder, YUSHIN TRADING</span>

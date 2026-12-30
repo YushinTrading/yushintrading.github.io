@@ -93,9 +93,12 @@ h1 span{display:inline-block} /* lines break only between phrases */
 }
 @media (max-width:479px){.actions{flex-direction:column;align-items:stretch}}
 
-/* Video card: looks like a video, opens the YouTube channel */
+/* Video card: poster image, plays the introduction in place (opens YouTube without scripts) */
 .video{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;isolation:isolate;container-type:inline-size;border-radius:26px;background:linear-gradient(155deg,#1E55AE 0%,#143F86 50%,#0E326F 100%);color:#fff;text-decoration:none;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 44px 80px -36px rgba(0,0,0,.65)}
 .video-art{position:absolute;z-index:-1;right:-10%;bottom:-40%;width:72%;opacity:.17}
+.video-poster{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover;object-position:right}
+.video::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,rgba(11,42,91,.6) 0,rgba(11,42,91,0) 38%,rgba(11,42,91,0) 62%,rgba(11,42,91,.6) 100%)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .video-head{position:absolute;left:5%;right:5%;top:7%;display:flex;align-items:center;gap:12px}
 .video-avatar{flex:none;width:36px;width:clamp(30px,8cqw,42px);height:auto;border-radius:50%;box-shadow:0 0 0 1.5px rgba(255,255,255,.6)}
 .video-title{display:block;font:600 .9375rem/1.25 var(--body);font-size:clamp(.8125rem,3.3cqw,1rem)}
@@ -238,22 +241,17 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
       <p class="place rise" style="--n:3">Seoul, South Korea. Local time <b id="seoul-time">UTC+9</b></p>
     </div>
 
-    <a class="video rise" style="--n:2" href="https://www.youtube.com/@yushin1991" target="_blank" rel="noopener" aria-label="Watch Yushin Trading in South Korea on YouTube">
-      <svg class="video-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
-        <defs><mask id="orbit-back" maskUnits="userSpaceOnUse" x="-10" y="-10" width="140" height="140"><rect x="-10" y="-10" width="140" height="140" fill="#fff"/><circle cx="60" cy="60" r="42.5" fill="#000"/></mask></defs>
-        <path mask="url(#orbit-back)" d="M112.6 40.8 A56 16 -20 0 0 7.4 79.2" fill="none" stroke="#6FA8FF" stroke-width="6" stroke-linecap="round"/>
-        <g fill="none" stroke="#fff"><circle cx="60" cy="60" r="40" stroke-width="5"/><ellipse cx="60" cy="60" rx="17" ry="40" stroke-width="3.5"/><path d="M60 20V100M20 60H100M25.4 40H94.6M25.4 80H94.6" stroke-width="3.5"/></g>
-        <path d="M112.6 40.8 A56 16 -20 0 1 7.4 79.2" fill="none" stroke="#6FA8FF" stroke-width="6" stroke-linecap="round"/>
-      </svg>
+    <a class="video rise" id="intro-video" data-video="eOY89S_lzsE" style="--n:2" href="https://www.youtube.com/watch?v=eOY89S_lzsE" target="_blank" rel="noopener" aria-label="Play the introduction video by Yushin Lee, in Russian, 3 minutes 30 seconds">
+      <img class="video-poster" src="intro-video.jpg" alt="Yushin Lee, founder of YUSHIN TRADING" width="1120" height="630">
       <span class="video-head">
         <img class="video-avatar" src="apple-touch-icon.png" alt="" width="180" height="180">
         <span>
-          <span class="video-title">Yushin Trading in South Korea</span>
-          <span class="video-handle">@yushin1991</span>
+          <span class="video-title">Meet Yushin Lee</span>
+          <span class="video-handle">In Russian, 3:30</span>
         </span>
       </span>
       <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
-      <span class="video-cta">Watch on YouTube</span>
+      <span class="video-cta">Watch the introduction</span>
     </a>
   </div>
 </section>
@@ -408,6 +406,9 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
   close.addEventListener('click', function () { viewer.close(); });
   viewer.addEventListener('click', function (e) { if (e.target === viewer) viewer.close(); });
 })();
+</script>
+<script>
+(function(){var a=document.getElementById("intro-video");if(!a)return;a.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var d=document.createElement("div");d.className="video";var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.video+"?autoplay=1&rel=0";f.title="Introduction by Yushin Lee, in Russian";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";d.appendChild(f);a.replaceWith(d);f.focus();});})();
 </script>
 </body>
 </html>

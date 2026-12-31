@@ -200,6 +200,27 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
 .channel .row-label{color:#A9B7D3}
 .channel .row-value{color:#fff;font:600 1.375rem/1.2 var(--display);font-size:clamp(1.1875rem,1rem + 1.1vw,1.625rem);letter-spacing:-.015em;transition:color .15s ease}
 .channel:hover .row-value{color:var(--sky)}
+.contact-lead{margin-top:12px}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:clamp(24px,3vw,34px) 0 0;padding:0;list-style:none}
+.app{display:grid;grid-template-columns:28px minmax(0,1fr);gap:2px 16px;align-items:center;width:100%;height:100%;padding:18px 20px;border:0;border-radius:14px;background:rgba(255,255,255,.08);color:#fff;font:inherit;text-align:left;text-decoration:none;cursor:pointer;transition:background-color .15s ease}
+.app:hover{background:rgba(255,255,255,.16)}
+.app svg{grid-row:span 2}
+.app-name{font:600 1.0625rem/1.3 var(--display)}
+.app-id{color:#C9D3E6;font-size:.875rem;line-height:1.4;overflow-wrap:anywhere}
+.contact .follow{margin-top:34px;color:#fff;font-size:1.0625rem;font-weight:600}
+.social{display:flex;flex-wrap:wrap;gap:10px 28px;margin:12px 0 0;padding:0;list-style:none}
+.social a{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:#fff;text-decoration:none}
+.social a:hover{color:var(--sky)}
+.social svg{width:22px;height:22px}
+.idbox{width:min(400px,calc(100vw - 40px));padding:28px;border:0;border-radius:18px;background:#fff;color:var(--text)}
+.idbox::backdrop{background:rgba(6,20,46,.6)}
+.idbox h3{font-size:1.25rem}
+.idbox p{margin-top:8px}
+.idbox output{display:block;margin:18px 0;padding:14px 16px;border-radius:12px;background:var(--mist);color:var(--ink);font:600 1.25rem/1.3 var(--display);overflow-wrap:anywhere;user-select:all}
+.idbox-actions{display:flex;flex-wrap:wrap;gap:10px}
+.idbox .btn-plain{background:var(--mist);color:var(--ink)}
+@media (max-width:859px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:479px){.apps{gap:10px}.app{grid-template-columns:minmax(0,1fr);padding:16px;align-content:start}.app svg{grid-row:auto;margin-bottom:6px}.app-id{font-size:.8125rem}}
 .site-footer{padding-block:0 36px;background:var(--ink);color:#A9B7D3;font-size:.875rem;line-height:1.6}
 .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px}
 .foot img{height:34px;width:auto}
@@ -332,12 +353,25 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
 <section class="contact" id="contact">
   <div class="wrap">
     <h2>Talk to me directly.</h2>
+    <p class="contact-lead">Tap an app to start a chat. I answer in English, Russian and Korean.</p>
+    <ul class="apps">
+      <li><a class="app" href="https://wa.me/821030703449" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span class="app-name">WhatsApp</span><span class="app-id">+82 10 3070 3449</span></a></li>
+      <li><a class="app" href="https://t.me/yushintrading" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg><span class="app-name">Telegram</span><span class="app-id">@yushintrading</span></a></li>
+      <li><a class="app" href="viber://chat?number=%2B821030703449"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M11.4 0C9.473.028 5.333.344 3.02 2.467 1.302 4.187.696 6.7.633 9.817.57 12.933.488 18.776 6.12 20.36h.003l-.004 2.416s-.037.977.61 1.177c.777.242 1.234-.5 1.98-1.302.407-.44.972-1.084 1.397-1.58 3.85.326 6.812-.416 7.15-.525.776-.252 5.176-.816 5.892-6.657.74-6.02-.36-9.83-2.34-11.546-.596-.55-3.006-2.3-8.375-2.323 0 0-.395-.025-1.037-.017zm.058 1.693c.545-.004.88.017.88.017 4.542.02 6.717 1.388 7.222 1.846 1.675 1.435 2.53 4.868 1.906 9.897v.002c-.604 4.878-4.174 5.184-4.832 5.395-.28.09-2.882.737-6.153.524 0 0-2.436 2.94-3.197 3.704-.12.12-.26.167-.352.144-.13-.033-.166-.188-.165-.414l.02-4.018c-4.762-1.32-4.485-6.292-4.43-8.895.054-2.604.543-4.738 1.996-6.173 1.96-1.773 5.474-2.018 7.11-2.03zm.38 2.602c-.167 0-.303.135-.304.302 0 .167.133.303.3.305 1.624.01 2.946.537 4.028 1.592 1.073 1.046 1.62 2.468 1.633 4.334.002.167.14.3.307.3.166-.002.3-.138.3-.304-.014-1.984-.618-3.596-1.816-4.764-1.19-1.16-2.692-1.753-4.447-1.765zm-3.96.695c-.19-.032-.4.005-.616.117l-.01.002c-.43.247-.816.562-1.146.932-.002.004-.006.004-.008.008-.267.323-.42.638-.46.948-.008.046-.01.093-.007.14 0 .136.022.27.065.4l.013.01c.135.48.473 1.276 1.205 2.604.42.768.903 1.5 1.446 2.186.27.344.56.673.87.984l.132.132c.31.308.64.6.984.87.686.543 1.418 1.027 2.186 1.447 1.328.733 2.126 1.07 2.604 1.206l.01.014c.13.042.265.064.402.063.046.002.092 0 .138-.008.31-.036.627-.19.948-.46.004 0 .003-.002.008-.005.37-.33.683-.72.93-1.148l.003-.01c.225-.432.15-.842-.18-1.12-.004 0-.698-.58-1.037-.83-.36-.255-.73-.492-1.113-.71-.51-.285-1.032-.106-1.248.174l-.447.564c-.23.283-.657.246-.657.246-3.12-.796-3.955-3.955-3.955-3.955s-.037-.426.248-.656l.563-.448c.277-.215.456-.737.17-1.248-.217-.383-.454-.756-.71-1.115-.25-.34-.826-1.033-.83-1.035-.137-.165-.31-.265-.502-.297zm4.49.88c-.158.002-.29.124-.3.282-.01.167.115.312.282.324 1.16.085 2.017.466 2.645 1.15.63.688.93 1.524.906 2.57-.002.168.13.306.3.31.166.003.305-.13.31-.297.025-1.175-.334-2.193-1.067-2.994-.74-.81-1.777-1.253-3.05-1.346h-.024zm.463 1.63c-.16.002-.29.127-.3.287-.008.167.12.31.288.32.523.028.875.175 1.113.422.24.245.388.62.416 1.164.01.167.15.295.318.287.167-.008.295-.15.287-.317-.03-.644-.215-1.178-.58-1.557-.367-.378-.893-.574-1.52-.607h-.018z"/></svg><span class="app-name">Viber</span><span class="app-id">+82 10 3070 3449</span></a></li>
+      <li><a class="app" href="https://line.me/ti/p/~yushinlee0117" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg><span class="app-name">LINE</span><span class="app-id">yushinlee0117</span></a></li>
+      <li><button class="app" type="button" data-app="WeChat" data-id="yushintrading" data-open="weixin://"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/></svg><span class="app-name">WeChat</span><span class="app-id">yushintrading</span></button></li>
+      <li><button class="app" type="button" data-app="KakaoTalk" data-id="skyfm01" data-open="kakaotalk://"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M22.125 0H1.875C.8394 0 0 .8394 0 1.875v20.25C0 23.1606.8394 24 1.875 24h20.25C23.1606 24 24 23.1606 24 22.125V1.875C24 .8394 23.1606 0 22.125 0zM12 18.75c-.591 0-1.1697-.0413-1.7317-.1209-.5626.3965-3.813 2.6797-4.1198 2.7225 0 0-.1258.0489-.2328-.0141s-.0876-.2282-.0876-.2282c.0322-.2198.8426-3.0183.992-3.5333-2.7452-1.36-4.5701-3.7686-4.5701-6.5135C2.25 6.8168 6.6152 3.375 12 3.375s9.75 3.4418 9.75 7.6875c0 4.2457-4.3652 7.6875-9.75 7.6875zM8.0496 9.8672h-.8777v3.3417c0 .2963-.2523.5372-.5625.5372s-.5625-.2409-.5625-.5372V9.8672h-.8777c-.3044 0-.552-.2471-.552-.5508s.2477-.5508.552-.5508h2.8804c.3044 0 .552.2471.552.5508s-.2477.5508-.552.5508zm10.9879 2.9566a.558.558 0 0 1 .108.4167.5588.5588 0 0 1-.2183.371.5572.5572 0 0 1-.3383.1135.558.558 0 0 1-.4493-.2236l-1.3192-1.7479-.1952.1952v1.2273a.5635.5635 0 0 1-.5627.5628.563.563 0 0 1-.5625-.5625V9.3281c0-.3102.2523-.5625.5625-.5625s.5625.2523.5625.5625v1.209l1.5694-1.5694c.0807-.0807.1916-.1252.312-.1252.1404 0 .2814.0606.3871.1661.0985.0984.1573.2251.1654.3566.0082.1327-.036.2542-.1241.3425l-1.2818 1.2817 1.3845 1.8344zm-8.3502-3.5023c-.095-.2699-.3829-.5475-.7503-.5557-.3663.0083-.6542.2858-.749.5551l-1.3455 3.5415c-.1708.5305-.0217.7272.1333.7988a.8568.8568 0 0 0 .3576.0776c.2346 0 .4139-.0952.4678-.2481l.2787-.7297 1.7152.0001.2785.7292c.0541.1532.2335.2484.4681.2484a.8601.8601 0 0 0 .3576-.0775c.1551-.0713.3041-.2681.1329-.7999l-1.3449-3.5398zm-1.3116 2.4433l.5618-1.5961.5618 1.5961H9.3757zm5.9056 1.3836c0 .2843-.2418.5156-.5391.5156h-1.8047c-.2973 0-.5391-.2314-.5391-.5156V9.3281c0-.3102.2576-.5625.5742-.5625s.5742.2523.5742.5625v3.3047h1.1953c.2974 0 .5392.2314.5392.5156z"/></svg><span class="app-name">KakaoTalk</span><span class="app-id">skyfm01</span></button></li>
+    </ul>
     <ul class="rows">
       <li><a class="row channel" href="mailto:info@yushin1991.com"><span class="row-label">Email</span><span class="row-value">info@yushin1991.com</span></a></li>
-      <li><a class="row channel" href="https://wa.me/821030703449" target="_blank" rel="noopener"><span class="row-label">WhatsApp</span><span class="row-value figures">+82 10 3070 3449</span></a></li>
-      <li><a class="row channel" href="https://t.me/yushintrading" target="_blank" rel="noopener"><span class="row-label">Telegram</span><span class="row-value">@yushintrading</span></a></li>
-      <li><a class="row channel" href="https://www.youtube.com/@yushin1991" target="_blank" rel="noopener"><span class="row-label">YouTube</span><span class="row-value">@yushin1991</span></a></li>
-      <li><a class="row channel" href="https://www.linkedin.com/in/yushinlee0117" target="_blank" rel="noopener"><span class="row-label">LinkedIn</span><span class="row-value">Yushin Lee</span></a></li>
+      <li><a class="row channel" href="tel:+821030703449"><span class="row-label">Phone</span><span class="row-value figures">+82 10 3070 3449</span></a></li>
+    </ul>
+    <h3 class="follow">Follow</h3>
+    <ul class="social">
+      <li><a href="https://www.youtube.com/@yushin1991" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span>YouTube</span></a></li>
+      <li><a href="https://www.instagram.com/yushintrading/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>Instagram</span></a></li>
+      <li><a href="https://www.facebook.com/profile.php?id=61598196994567" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span>Facebook</span></a></li>
+      <li><a href="https://www.linkedin.com/in/yushinlee0117" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a></li>
     </ul>
   </div>
 </section>
@@ -354,6 +388,17 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
 <dialog class="viewer" id="cert-viewer" aria-label="Certificate of Business Registration">
   <div class="viewer-bar"><button class="btn btn-small" type="button" id="cert-close">Close</button></div>
   <img src="certificate.jpg" alt="Certificate of Business Registration for YUSHIN TRADING" width="1100" height="1555" loading="lazy">
+</dialog>
+
+<dialog class="idbox" id="idbox" aria-labelledby="idbox-title">
+  <h3 id="idbox-title"></h3>
+  <p id="idbox-help"></p>
+  <output id="idbox-id"></output>
+  <div class="idbox-actions">
+    <button class="btn btn-small" type="button" id="idbox-copy">Copy ID</button>
+    <a class="btn btn-small btn-plain" id="idbox-open" href="#">Open app</a>
+    <button class="btn btn-small btn-plain" type="button" id="idbox-close">Close</button>
+  </div>
 </dialog>
 
 <script type="application/ld+json">
@@ -380,7 +425,7 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
     "addressLocality": "Seoul",
     "addressCountry": "KR"
   },
-  "sameAs": ["https://www.youtube.com/@yushin1991", "https://t.me/yushintrading", "https://www.linkedin.com/in/yushinlee0117"]
+  "sameAs": ["https://www.youtube.com/@yushin1991", "https://t.me/yushintrading", "https://www.linkedin.com/in/yushinlee0117", "https://www.instagram.com/yushintrading/", "https://www.facebook.com/profile.php?id=61598196994567"]
 }
 </script>
 <script>
@@ -395,6 +440,35 @@ h2{font-weight:700;font-size:clamp(1.625rem,1.15rem + 1.9vw,2.5rem);line-height:
   function tick() { el.textContent = fmt.format(new Date()) + ' (UTC+9)'; }
   tick();
   setInterval(tick, 15000);
+})();
+
+/* WeChat and KakaoTalk have no public chat link for personal accounts: show the ID and copy it. */
+(function () {
+  var box = document.getElementById('idbox');
+  if (!box) return;
+  var get = function (id) { return document.getElementById(id); };
+  var out = get('idbox-id'), copy = get('idbox-copy'), open = get('idbox-open');
+  function put() {
+    var ok = function () { copy.textContent = 'Copied'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(out.textContent).then(ok, function () {});
+  }
+  document.querySelectorAll('.app[data-id]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      get('idbox-title').textContent = b.dataset.app;
+      get('idbox-help').textContent = 'Add me in ' + b.dataset.app + ' with this ID, or search for +82 10 3070 3449.';
+      out.textContent = b.dataset.id;
+      copy.textContent = 'Copy ID';
+      open.href = b.dataset.open;
+      open.textContent = 'Open ' + b.dataset.app;
+      open.hidden = !/Android|iPhone|iPad/i.test(navigator.userAgent);
+      open.style.display = open.hidden ? 'none' : '';
+      box.showModal();
+      put();
+    });
+  });
+  copy.addEventListener('click', put);
+  get('idbox-close').addEventListener('click', function () { box.close(); });
+  box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
 })();
 
 /* Certificate viewer: opens the larger image in a dialog. */
